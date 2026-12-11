@@ -13275,6 +13275,22 @@
       ]
     },
     {
+      "id": "plaid/quickstart#638",
+      "repo": "plaid/quickstart",
+      "pr": 638,
+      "base": "917c049d37cc6d0135c6dbb9313769fae9613a1e",
+      "head": "9534eb13ecca3b0270cdd5ede0b0e0b50d981933",
+      "package": "plaid-python",
+      "ecosystem": "pypi",
+      "from": "45.0.0",
+      "to": "48.0.0",
+      "license": "MIT",
+      "mergedAt": "2026-12-10T23:16:18Z",
+      "files": [
+        "python/server.py"
+      ]
+    },
+    {
       "id": "pmd/pmd-github-action#231",
       "repo": "pmd/pmd-github-action",
       "pr": 231,
