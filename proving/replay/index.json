@@ -16261,6 +16261,57 @@
       ]
     },
     {
+      "id": "stripe-samples/accept-a-payment#3272",
+      "repo": "stripe-samples/accept-a-payment",
+      "pr": 3272,
+      "base": "8ec93e42c509fa0e85f88d31a5d562515b58c69a",
+      "head": "5e0ce333cc0870007cfc7d592163f3df38826c1d",
+      "package": "github.com/stripe/stripe-go",
+      "ecosystem": "go",
+      "from": "84.3.0",
+      "to": "87.2.0",
+      "license": "MIT",
+      "mergedAt": "2026-12-16T15:11:53Z",
+      "files": [
+        "custom-payment-flow/server/go/server.go",
+        "elements-with-checkout-sessions/server/go/server.go",
+        "payment-element/server/go/server.go",
+        "prebuilt-checkout-page/server/go/server.go"
+      ]
+    },
+    {
+      "id": "stripe-samples/checkout-one-time-payments#786",
+      "repo": "stripe-samples/checkout-one-time-payments",
+      "pr": 786,
+      "base": "c834ba3ae155bd77a6aeb5879b58edd6a944af00",
+      "head": "56f23765ede15cab34112718bdf73ec262aab8be",
+      "package": "github.com/stripe/stripe-go",
+      "ecosystem": "go",
+      "from": "84.2.0",
+      "to": "87.2.0",
+      "license": "MIT",
+      "mergedAt": "2026-12-16T14:37:30Z",
+      "files": [
+        "server/go/server.go"
+      ]
+    },
+    {
+      "id": "stripe-samples/checkout-single-subscription#1225",
+      "repo": "stripe-samples/checkout-single-subscription",
+      "pr": 1225,
+      "base": "19f81b6717c152cfa30911d16604fc7e6edfeefe",
+      "head": "e3e178be24b4363f05d89e693bd1d9c9de8391d6",
+      "package": "github.com/stripe/stripe-go",
+      "ecosystem": "go",
+      "from": "84.2.0",
+      "to": "87.2.0",
+      "license": "MIT",
+      "mergedAt": "2026-12-16T14:45:04Z",
+      "files": [
+        "server/go/server.go"
+      ]
+    },
+    {
       "id": "stripe-samples/identity#1023",
       "repo": "stripe-samples/identity",
       "pr": 1023,
@@ -16293,6 +16344,25 @@
         "approve-authorization/server/go/server.go",
         "create-cardholders-and-cards/server/go/server.go",
         "issuing-elements/server/go/server.go"
+      ]
+    },
+    {
+      "id": "stripe-samples/subscription-use-cases#1232",
+      "repo": "stripe-samples/subscription-use-cases",
+      "pr": 1232,
+      "base": "fb6e9d4a01bcbaea17eb3ad686e0e97e79f1def2",
+      "head": "67d5ae0d171b2826c9e00125d6d559a418049ae7",
+      "package": "github.com/stripe/stripe-go",
+      "ecosystem": "go",
+      "from": "84.2.0",
+      "to": "87.2.0",
+      "license": "MIT",
+      "mergedAt": "2026-12-16T15:11:55Z",
+      "files": [
+        "fixed-price-subscriptions/server/go/server.go",
+        "usage-based-subscriptions-legacy/server/go/report_usage.go",
+        "usage-based-subscriptions-legacy/server/go/server.go",
+        "usage-based-subscriptions/server/go/server.go"
       ]
     },
     {
