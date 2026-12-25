@@ -4,271 +4,253 @@
   "systems": {
     "linux": {
       "runs": 10,
-      "blocked": 10,
-      "p95Seconds": 32.8
+      "blocked": 9,
+      "p95Seconds": 30.1
     },
     "darwin": {
-      "runs": 5,
-      "blocked": 5,
-      "p95Seconds": 33
+      "runs": 7,
+      "blocked": 6,
+      "p95Seconds": 39.7
     },
     "win32": {
       "runs": 10,
       "blocked": 10,
-      "p95Seconds": 63
+      "p95Seconds": 63.7
     }
   },
-  "problems": [],
+  "problems": [
+    "darwin: Error: GET /repos/InvariantApp/l9-provider/commits/cf0e0373192ae7ba4688c9f7c3900ef07a73d06b/check-runs?check_name=check: 500 ",
+    "linux: Error: GET /repos/InvariantApp/l9-provider/commits/e099248577738e5c80d57587b0f1f3f16774df99/check-runs?check_name=check: 500 "
+  ],
   "journeys": [
     {
       "os": "darwin",
       "runner": "macOS",
-      "at": "2026-12-24T10:57:10.669Z",
-      "seconds": 33,
+      "at": "2026-12-25T10:59:33.669Z",
+      "seconds": 36.2,
       "steps": {
-        "cloned": 0.5,
-        "installed from npm": 6.1,
-        "init passed": 6.9,
-        "pushed": 10.2,
-        "pull request opened": 11.5,
-        "check started": 27.7,
-        "check concluded": 33
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "darwin",
-      "runner": "macOS",
-      "at": "2026-12-24T10:52:30.514Z",
-      "seconds": 26.4,
-      "steps": {
-        "cloned": 0.9,
-        "installed from npm": 5.1,
-        "init passed": 6,
-        "pushed": 9,
-        "pull request opened": 10.2,
-        "check started": 21.1,
-        "check concluded": 26.4
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "darwin",
-      "runner": "macOS",
-      "at": "2026-12-24T10:47:19.091Z",
-      "seconds": 31.8,
-      "steps": {
-        "cloned": 0.5,
-        "installed from npm": 4.6,
-        "init passed": 5.7,
-        "pushed": 8.8,
-        "pull request opened": 10,
-        "check started": 26.5,
-        "check concluded": 31.8
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "darwin",
-      "runner": "macOS",
-      "at": "2026-12-24T10:53:17.241Z",
-      "seconds": 24.7,
-      "steps": {
-        "cloned": 0.4,
-        "installed from npm": 3.7,
-        "init passed": 4.3,
-        "pushed": 7.3,
-        "pull request opened": 8.5,
-        "check started": 19.4,
-        "check concluded": 24.7
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "darwin",
-      "runner": "macOS",
-      "at": "2026-12-24T10:51:42.796Z",
-      "seconds": 27.3,
-      "steps": {
-        "cloned": 0.5,
-        "installed from npm": 5.8,
-        "init passed": 6.7,
-        "pushed": 9.9,
-        "pull request opened": 11.1,
-        "check started": 22,
-        "check concluded": 27.3
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:45:48.212Z",
-      "seconds": 28.3,
-      "steps": {
-        "cloned": 0.2,
-        "installed from npm": 3.1,
-        "init passed": 3.5,
-        "pushed": 5.9,
-        "pull request opened": 7.1,
-        "check started": 23,
-        "check concluded": 28.3
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:46:33.201Z",
-      "seconds": 27.5,
-      "steps": {
-        "cloned": 0.2,
-        "installed from npm": 2,
-        "init passed": 2.5,
-        "pushed": 5.1,
-        "pull request opened": 6.2,
-        "check started": 17,
-        "check concluded": 27.5
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:45:43.549Z",
-      "seconds": 31.5,
-      "steps": {
-        "cloned": 0.7,
-        "installed from npm": 5.5,
-        "init passed": 6.2,
-        "pushed": 8.8,
-        "pull request opened": 10.1,
-        "check started": 21,
-        "check concluded": 31.5
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:45:54.776Z",
-      "seconds": 30.5,
-      "steps": {
-        "cloned": 0.3,
-        "installed from npm": 4.5,
-        "init passed": 5.3,
-        "pushed": 7.9,
+        "cloned": 0.6,
+        "installed from npm": 4.3,
+        "init passed": 5,
+        "pushed": 8,
         "pull request opened": 9.1,
-        "check started": 25.3,
-        "check concluded": 30.5
+        "check started": 25.5,
+        "check concluded": 36.2
       },
       "conclusion": "failure",
       "ok": true
     },
     {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:45:46.317Z",
-      "seconds": 25.2,
-      "steps": {
-        "cloned": 0.2,
-        "installed from npm": 4.6,
-        "init passed": 5.4,
-        "pushed": 8.1,
-        "pull request opened": 9.3,
-        "check started": 20,
-        "check concluded": 25.2
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:45:43.094Z",
-      "seconds": 32.8,
-      "steps": {
-        "cloned": 0.9,
-        "installed from npm": 5.8,
-        "init passed": 6.3,
-        "pushed": 9.4,
-        "pull request opened": 10.9,
-        "check started": 27.4,
-        "check concluded": 32.8
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:46:04.092Z",
-      "seconds": 30.4,
-      "steps": {
-        "cloned": 0.3,
-        "installed from npm": 4.6,
-        "init passed": 5.1,
-        "pushed": 7.7,
-        "pull request opened": 8.8,
-        "check started": 19.8,
-        "check concluded": 30.4
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:46:31.348Z",
-      "seconds": 23.3,
-      "steps": {
-        "cloned": 0.2,
-        "installed from npm": 3.2,
-        "init passed": 3.9,
-        "pushed": 6.2,
-        "pull request opened": 7.3,
-        "check started": 18,
-        "check concluded": 23.3
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:46:43.782Z",
-      "seconds": 28.6,
-      "steps": {
-        "cloned": 0.7,
-        "installed from npm": 2.9,
-        "init passed": 3.3,
-        "pushed": 5.9,
-        "pull request opened": 7.1,
-        "check started": 23.3,
-        "check concluded": 28.6
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "linux",
-      "runner": "Linux",
-      "at": "2026-12-24T10:46:33.970Z",
-      "seconds": 24.3,
+      "os": "darwin",
+      "runner": "macOS",
+      "at": "2026-12-25T11:05:07.180Z",
+      "seconds": 39.7,
       "steps": {
         "cloned": 0.8,
-        "installed from npm": 2.9,
+        "installed from npm": 6.6,
+        "init passed": 7.7,
+        "pushed": 10.9,
+        "pull request opened": 12.2,
+        "check started": 28.9,
+        "check concluded": 39.7
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "darwin",
+      "runner": "macOS",
+      "at": "2026-12-25T11:10:15.100Z",
+      "seconds": 32.1,
+      "steps": {
+        "cloned": 0.5,
+        "installed from npm": 5.5,
+        "init passed": 6.4,
+        "pushed": 9.4,
+        "pull request opened": 10.6,
+        "check started": 26.8,
+        "check concluded": 32.1
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "darwin",
+      "runner": "macOS",
+      "at": "2026-12-25T11:00:06.697Z",
+      "seconds": 17.1,
+      "steps": {
+        "cloned": 0.6,
+        "installed from npm": 4.9,
+        "init passed": 6,
+        "pushed": 9.8,
+        "pull request opened": 11.5
+      },
+      "ok": false,
+      "problem": "Error: GET /repos/InvariantApp/l9-provider/commits/cf0e0373192ae7ba4688c9f7c3900ef07a73d06b/check-runs?check_name=check: 500 "
+    },
+    {
+      "os": "darwin",
+      "runner": "macOS",
+      "at": "2026-12-25T11:00:28.580Z",
+      "seconds": 24.3,
+      "steps": {
+        "cloned": 0.5,
+        "installed from npm": 3.3,
         "init passed": 3.9,
-        "pushed": 6.8,
-        "pull request opened": 8.1,
+        "pushed": 6.9,
+        "pull request opened": 7.9,
+        "check started": 18.9,
+        "check concluded": 24.3
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "darwin",
+      "runner": "macOS",
+      "at": "2026-12-25T11:00:46.264Z",
+      "seconds": 30.6,
+      "steps": {
+        "cloned": 0.5,
+        "installed from npm": 3.9,
+        "init passed": 5,
+        "pushed": 7.8,
+        "pull request opened": 8.9,
+        "check started": 19.9,
+        "check concluded": 30.6
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "darwin",
+      "runner": "macOS",
+      "at": "2026-12-25T11:06:09.800Z",
+      "seconds": 24.5,
+      "steps": {
+        "cloned": 0.4,
+        "installed from npm": 4.1,
+        "init passed": 4.6,
+        "pushed": 7.2,
+        "pull request opened": 8.2,
+        "check started": 24.5,
+        "check concluded": 24.5
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:58:51.026Z",
+      "seconds": 24.2,
+      "steps": {
+        "cloned": 0.4,
+        "installed from npm": 3.1,
+        "init passed": 3.7,
+        "pushed": 6.3,
+        "pull request opened": 7.7,
+        "check started": 18.8,
+        "check concluded": 24.2
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:59:36.719Z",
+      "seconds": 12.4,
+      "steps": {
+        "cloned": 0.2,
+        "installed from npm": 3.3,
+        "init passed": 3.9,
+        "pushed": 6,
+        "pull request opened": 7
+      },
+      "ok": false,
+      "problem": "Error: GET /repos/InvariantApp/l9-provider/commits/e099248577738e5c80d57587b0f1f3f16774df99/check-runs?check_name=check: 500 "
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:58:48.492Z",
+      "seconds": 29.5,
+      "steps": {
+        "cloned": 0.2,
+        "installed from npm": 4.3,
+        "init passed": 4.8,
+        "pushed": 7.3,
+        "pull request opened": 8.3,
+        "check started": 19,
+        "check concluded": 29.5
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:58:50.417Z",
+      "seconds": 24.5,
+      "steps": {
+        "cloned": 0.7,
+        "installed from npm": 4.2,
+        "init passed": 4.6,
+        "pushed": 7,
+        "pull request opened": 8.2,
+        "check started": 19.1,
+        "check concluded": 24.5
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:59:07.696Z",
+      "seconds": 30.1,
+      "steps": {
+        "cloned": 0.3,
+        "installed from npm": 4.3,
+        "init passed": 4.8,
+        "pushed": 7.5,
+        "pull request opened": 8.6,
+        "check started": 24.8,
+        "check concluded": 30.1
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:58:51.625Z",
+      "seconds": 22.6,
+      "steps": {
+        "cloned": 0.3,
+        "installed from npm": 2.4,
+        "init passed": 2.9,
+        "pushed": 5.4,
+        "pull request opened": 6.6,
+        "check started": 17.3,
+        "check concluded": 22.6
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:58:48.366Z",
+      "seconds": 24.3,
+      "steps": {
+        "cloned": 0.3,
+        "installed from npm": 4.1,
+        "init passed": 4.5,
+        "pushed": 7.1,
+        "pull request opened": 8.2,
         "check started": 19,
         "check concluded": 24.3
       },
@@ -276,18 +258,52 @@
       "ok": true
     },
     {
-      "os": "win32",
-      "runner": "Windows",
-      "at": "2026-12-24T10:58:11.829Z",
-      "seconds": 57,
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:59:27.347Z",
+      "seconds": 22.6,
       "steps": {
-        "cloned": 2.4,
-        "installed from npm": 29.3,
-        "init passed": 30.6,
-        "pushed": 34.2,
-        "pull request opened": 35.4,
-        "check started": 46.3,
-        "check concluded": 57
+        "cloned": 0.3,
+        "installed from npm": 2,
+        "init passed": 2.5,
+        "pushed": 5.3,
+        "pull request opened": 6.4,
+        "check started": 17.3,
+        "check concluded": 22.6
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:59:29.967Z",
+      "seconds": 28.5,
+      "steps": {
+        "cloned": 0.6,
+        "installed from npm": 3.3,
+        "init passed": 3.9,
+        "pushed": 6.2,
+        "pull request opened": 7.1,
+        "check started": 17.9,
+        "check concluded": 28.5
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "linux",
+      "runner": "Linux",
+      "at": "2026-12-25T10:59:34.357Z",
+      "seconds": 28.9,
+      "steps": {
+        "cloned": 0.5,
+        "installed from npm": 2.8,
+        "init passed": 3.4,
+        "pushed": 5.9,
+        "pull request opened": 7,
+        "check started": 18.1,
+        "check concluded": 28.9
       },
       "conclusion": "failure",
       "ok": true
@@ -295,84 +311,16 @@
     {
       "os": "win32",
       "runner": "Windows",
-      "at": "2026-12-24T11:04:57.329Z",
-      "seconds": 57.9,
-      "steps": {
-        "cloned": 3,
-        "installed from npm": 30.8,
-        "init passed": 32.2,
-        "pushed": 35.5,
-        "pull request opened": 36.8,
-        "check started": 47.5,
-        "check concluded": 57.9
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "win32",
-      "runner": "Windows",
-      "at": "2026-12-24T10:59:36.806Z",
-      "seconds": 53.4,
-      "steps": {
-        "cloned": 2.3,
-        "installed from npm": 24.2,
-        "init passed": 25.8,
-        "pushed": 35.1,
-        "pull request opened": 36.8,
-        "check started": 48,
-        "check concluded": 53.4
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "win32",
-      "runner": "Windows",
-      "at": "2026-12-24T11:00:57.943Z",
-      "seconds": 62.9,
-      "steps": {
-        "cloned": 2.7,
-        "installed from npm": 34.3,
-        "init passed": 35.9,
-        "pushed": 39.5,
-        "pull request opened": 41.1,
-        "check started": 57.5,
-        "check concluded": 62.9
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "win32",
-      "runner": "Windows",
-      "at": "2026-12-24T11:02:26.500Z",
-      "seconds": 48.5,
-      "steps": {
-        "cloned": 2.1,
-        "installed from npm": 26.1,
-        "init passed": 27.8,
-        "pushed": 31.3,
-        "pull request opened": 32.4,
-        "check started": 48.5,
-        "check concluded": 48.5
-      },
-      "conclusion": "failure",
-      "ok": true
-    },
-    {
-      "os": "win32",
-      "runner": "Windows",
-      "at": "2026-12-24T11:02:25.207Z",
-      "seconds": 63,
+      "at": "2026-12-25T11:06:11.720Z",
+      "seconds": 51,
       "steps": {
         "cloned": 2,
-        "installed from npm": 25,
-        "init passed": 26.5,
-        "pushed": 30,
-        "pull request opened": 31.1,
-        "check started": 57.6,
-        "check concluded": 63
+        "installed from npm": 23.9,
+        "init passed": 24.9,
+        "pushed": 28.3,
+        "pull request opened": 29.5,
+        "check started": 40.4,
+        "check concluded": 51
       },
       "conclusion": "failure",
       "ok": true
@@ -380,16 +328,16 @@
     {
       "os": "win32",
       "runner": "Windows",
-      "at": "2026-12-24T11:03:13.339Z",
-      "seconds": 50,
+      "at": "2026-12-25T11:11:40.755Z",
+      "seconds": 53.9,
       "steps": {
-        "cloned": 2.5,
-        "installed from npm": 27.3,
-        "init passed": 28.8,
-        "pushed": 32.6,
-        "pull request opened": 33.9,
-        "check started": 44.8,
-        "check concluded": 50
+        "cloned": 3.8,
+        "installed from npm": 31.1,
+        "init passed": 32.7,
+        "pushed": 36.1,
+        "pull request opened": 37.3,
+        "check started": 48.5,
+        "check concluded": 53.9
       },
       "conclusion": "failure",
       "ok": true
@@ -397,16 +345,67 @@
     {
       "os": "win32",
       "runner": "Windows",
-      "at": "2026-12-24T11:03:40.713Z",
-      "seconds": 47.4,
+      "at": "2026-12-25T11:07:03.688Z",
+      "seconds": 51.8,
+      "steps": {
+        "cloned": 2.2,
+        "installed from npm": 29.8,
+        "init passed": 31.3,
+        "pushed": 34.5,
+        "pull request opened": 35.6,
+        "check started": 46.6,
+        "check concluded": 51.8
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "win32",
+      "runner": "Windows",
+      "at": "2026-12-25T11:07:32.652Z",
+      "seconds": 53,
+      "steps": {
+        "cloned": 2,
+        "installed from npm": 30.7,
+        "init passed": 32.1,
+        "pushed": 36,
+        "pull request opened": 37.1,
+        "check started": 53,
+        "check concluded": 53
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "win32",
+      "runner": "Windows",
+      "at": "2026-12-25T11:08:22.972Z",
+      "seconds": 54.9,
+      "steps": {
+        "cloned": 2,
+        "installed from npm": 28,
+        "init passed": 29.5,
+        "pushed": 32.6,
+        "pull request opened": 33.7,
+        "check started": 44.4,
+        "check concluded": 54.9
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "win32",
+      "runner": "Windows",
+      "at": "2026-12-25T11:08:54.836Z",
+      "seconds": 50.5,
       "steps": {
         "cloned": 2.3,
-        "installed from npm": 25.4,
-        "init passed": 26.5,
-        "pushed": 29.8,
-        "pull request opened": 31.2,
-        "check started": 42.1,
-        "check concluded": 47.4
+        "installed from npm": 28.3,
+        "init passed": 29.8,
+        "pushed": 33.2,
+        "pull request opened": 34.3,
+        "check started": 45.2,
+        "check concluded": 50.5
       },
       "conclusion": "failure",
       "ok": true
@@ -414,16 +413,33 @@
     {
       "os": "win32",
       "runner": "Windows",
-      "at": "2026-12-24T11:03:56.603Z",
-      "seconds": 56.2,
+      "at": "2026-12-25T11:09:42.696Z",
+      "seconds": 63.7,
+      "steps": {
+        "cloned": 2.5,
+        "installed from npm": 34.6,
+        "init passed": 35.9,
+        "pushed": 40.5,
+        "pull request opened": 41.7,
+        "check started": 52.9,
+        "check concluded": 63.7
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "win32",
+      "runner": "Windows",
+      "at": "2026-12-25T11:10:13.779Z",
+      "seconds": 53.6,
       "steps": {
         "cloned": 2.7,
-        "installed from npm": 32.7,
-        "init passed": 34.3,
-        "pushed": 38.2,
-        "pull request opened": 39.7,
-        "check started": 50.9,
-        "check concluded": 56.2
+        "installed from npm": 25.9,
+        "init passed": 27.4,
+        "pushed": 30.9,
+        "pull request opened": 32,
+        "check started": 48.3,
+        "check concluded": 53.6
       },
       "conclusion": "failure",
       "ok": true
@@ -431,16 +447,33 @@
     {
       "os": "win32",
       "runner": "Windows",
-      "at": "2026-12-24T11:04:29.325Z",
-      "seconds": 46,
+      "at": "2026-12-25T11:11:14.372Z",
+      "seconds": 51.6,
       "steps": {
-        "cloned": 1.9,
-        "installed from npm": 24,
-        "init passed": 25.5,
-        "pushed": 28.9,
-        "pull request opened": 30,
-        "check started": 40.8,
-        "check concluded": 46
+        "cloned": 2.1,
+        "installed from npm": 28.7,
+        "init passed": 30.4,
+        "pushed": 34.3,
+        "pull request opened": 35.4,
+        "check started": 46.3,
+        "check concluded": 51.6
+      },
+      "conclusion": "failure",
+      "ok": true
+    },
+    {
+      "os": "win32",
+      "runner": "Windows",
+      "at": "2026-12-25T11:11:18.748Z",
+      "seconds": 54.6,
+      "steps": {
+        "cloned": 2.4,
+        "installed from npm": 27.4,
+        "init passed": 28.9,
+        "pushed": 32.2,
+        "pull request opened": 33.2,
+        "check started": 44,
+        "check concluded": 54.6
       },
       "conclusion": "failure",
       "ok": true
