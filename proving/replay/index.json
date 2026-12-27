@@ -7561,6 +7561,32 @@
       ]
     },
     {
+      "id": "grffn9/finance-app#54",
+      "repo": "grffn9/finance-app",
+      "pr": 54,
+      "base": "4c562118a18d80353988a099693f27ad2710a150",
+      "head": "3afb50877f6a9565b5aea895512f538ee08dadfd",
+      "package": "plaid",
+      "ecosystem": "npm",
+      "from": "",
+      "to": "53",
+      "license": "MIT",
+      "mergedAt": "2026-12-26T15:49:23Z",
+      "files": [
+        "acceptance/support/plaidRedirect.mjs",
+        "src/providers/plaid/client.ts",
+        "src/providers/plaid/mappers.ts",
+        "src/providers/plaid/provider.ts",
+        "src/providers/plaid/webhook.ts",
+        "test/plaidClient.test.ts",
+        "test/plaidProvider.test.ts",
+        "test/plaidProviderCalls.test.ts",
+        "test/plaidWebhookFixtures.ts",
+        "test/plaidWebhookRoute.test.ts",
+        "test/units.test.ts"
+      ]
+    },
+    {
       "id": "griptape-ai/griptape#422",
       "repo": "griptape-ai/griptape",
       "pr": 422,
@@ -10124,6 +10150,38 @@
       "mergedAt": "2026-05-22T18:50:09Z",
       "files": [
         "esp/esp/program/modules/handlers/creditcardmodule_stripe.py"
+      ]
+    },
+    {
+      "id": "lelledev/upaygo#60",
+      "repo": "lelledev/upaygo",
+      "pr": 60,
+      "base": "53549fcf59a2a416621355f127f70614474e0d8a",
+      "head": "2e2e79252c3d79e38615ab0f0565c0ec6eb4d8fa",
+      "package": "github.com/stripe/stripe-go",
+      "ecosystem": "go",
+      "from": "82.5.1",
+      "to": "87.3.0",
+      "license": "MIT",
+      "mergedAt": "2026-12-26T17:49:22Z",
+      "files": [
+        "config/stripe_client.go",
+        "controller/rest/intent/cancel/restintentcancel_integration_test.go",
+        "controller/rest/intent/capture/restintentcapture_integration_test.go",
+        "controller/rest/intent/confirm/restintentconfirm_integration_test.go",
+        "controller/rest/intent/get/restintentget_integration_test.go",
+        "customer/customerstripe.go",
+        "error/error_test.go",
+        "error/stripe.go",
+        "internal/stripetest/stripetest.go",
+        "main.go",
+        "payment/intent/cancel/intentcancel_integration_test.go",
+        "payment/intent/capture/intentcapture_integration_test.go",
+        "payment/intent/confirm/intentconfirm_integration_test.go",
+        "payment/intent/create/intentcreate.go",
+        "payment/intent/get/intentget_integration_test.go",
+        "payment/intent/stripeconv.go",
+        "payment/intent/stripeconv_test.go"
       ]
     },
     {
