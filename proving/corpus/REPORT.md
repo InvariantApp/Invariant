@@ -13,7 +13,7 @@ or a corpus written for it.
 - 1487 ran every stage (95.8%)
 - 55 stopped after `load`
 - 11 stopped after `budget`
-- median 764 ms per pair
+- median 942 ms per pair
 
 ### What stopped them
 
@@ -31,16 +31,16 @@ Error` |
 | 2 | `ContractError: `#/components/schemas/BankAccountInfo` is referenced but not defined, from 2 places including #/components/schemas/TransferInstrument/properties/bankAccount. The document has to define everything it points at before it can be compared.` |
 | 1 | `ContractError: /home/runner/work/Invariant/Invariant/.cache/corpus/77e2ebc28fc4e06678e23a79a3193b4719300c1652dc559598c7792de501c49f.json refers to /home/runner/work/Invariant/Invariant/common/schemas/common_user_prefs_schema.json, which cannot be read` |
 | 1 | `The worker was killed, which on this path means it ran out of memory.` |
-| 1 | `Stopped after 180000 ms, in `closure` (42s there). The difference between these two versions is larger than one pair's budget.` |
+| 1 | `Stopped after 180000 ms, in `closure` (39s there). The difference between these two versions is larger than one pair's budget.` |
 
 ## What real API changes look like
 
-Of the 1553 pairs, 1009 were purely additive:
+Of the 1553 pairs, 1008 were purely additive:
 the new version broke nothing. That is itself worth knowing, because it is
 the case this system should stay out of the way of.
 
-A raw diff of the rest finds 123885 breaking deltas.
-Lining the endpoints up first finds 124221.
+A raw diff of the rest finds 123886 breaking deltas.
+Lining the endpoints up first finds 124222.
 
 **336 of those are only visible after lining up.** Most real APIs
 put the version in the URL, so bumping it moves every endpoint at once. A diff
@@ -94,7 +94,7 @@ place, which is what this system is actually for.
 | twilio.com | 270 | 270 | 0 | 1016 | 241 | 337 |
 | xero.com | 90 | 81 | 0 | 9 | 9 | 0 |
 | kubernetes.io | 81 | 81 | 0 | 1813 | 503 | 60 |
-| datadoghq.com | 78 | 78 | 0 | 345 | 214 | 33 |
+| datadoghq.com | 78 | 78 | 0 | 346 | 215 | 33 |
 | paypal.com | 68 | 67 | 0 | 7986 | 2363 | 1049 |
 | intercom.com | 42 | 35 | 0 | 56 | 25 | 23 |
 | supabase.com | 39 | 39 | 0 | 846 | 352 | 301 |
@@ -153,7 +153,7 @@ says which bound it hit.
 | elastic.co:elasticsearch-openapi | 2026-09-14 921bdef to 2026-09-17 74ebc3f | Stopped after 180000 ms, in `diff` (179s there). The difference between these two versions is larger than one pair's bud |
 | elastic.co:elasticsearch-openapi | 2026-09-17 74ebc3f to 2026-09-18 ad270ce | Stopped after 180000 ms, in `diff` (179s there). The difference between these two versions is larger than one pair's bud |
 | stripe.com:spec3 | 2026-07-01 d5d11f6 to 2026-07-29 af5309c | The worker was killed, which on this path means it ran out of memory. |
-| stripe.com:spec3 | 2026-07-29 af5309c to 2026-08-26 30d3391 | Stopped after 180000 ms, in `closure` (42s there). The difference between these two versions is larger than one pair's b |
+| stripe.com:spec3 | 2026-07-29 af5309c to 2026-08-26 30d3391 | Stopped after 180000 ms, in `closure` (39s there). The difference between these two versions is larger than one pair's b |
 
 ## Changes waiting on one decision
 
